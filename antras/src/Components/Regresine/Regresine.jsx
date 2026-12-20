@@ -13,7 +13,7 @@ function Regresine() {
                         <h1 className='text-4xl mb-20 text-center text-orange-500'>Regresinė Hipnoterapija</h1>
 
                         <div className='text-2xl flex justify-center flex-wrap py-16 text-orange-500'>
-                            🌀 Regresinė Hipnoterapija su Neringa Melisa – Tavo vidinės kelionės pradžia
+                            🌀 Regresinė Hipnoterapija su Neringa – Tavo vidinės kelionės pradžia
                         </div>
 
                         <div className='text-xl flex justify-center flex-wrap py-16 text-orange-300 '>
@@ -21,7 +21,7 @@ function Regresine() {
                         </div>
 
                         <div className='text-xl flex-wrap py-16 text-orange-300 '>
-                            Aš esu <span>Neringa Melisa</span>, regresinės hipnoterapijos praktikė. Jau daugiau nei <span>penkerius metus</span> einu šiuo keliu –
+                            Aš esu <span>Neringa</span>, regresinės hipnoterapijos praktikė. Jau daugiau nei <span>penkerius metus</span> einu šiuo keliu –
                              per <span>asmenines ir profesines giliausias praktikas</span>, transformacijas ir mokymąsi. Mano darbas gimsta iš autentiškos patirties, širdies ir nuoširdaus noro padėti kitiems susitikti su savimi.
                         </div>
 
@@ -65,7 +65,7 @@ function Regresine() {
                         </div>
 
                         <h2 className='text-2xl flex-wrap py-2 text-orange-500'
-                        >Neringa Melisa
+                        >Neringa
                         </h2>
                         <div className='text-xl flex-wrap py-2 text-orange-300 '>
                             Regresinės hipnoterapijos praktikė
